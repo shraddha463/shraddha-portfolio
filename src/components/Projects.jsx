@@ -46,8 +46,8 @@ function Projects() {
       description:
         "A professional and responsive portfolio website showcasing my skills, projects and educational background.",
       technologies: ["React", "Vite", "Bootstrap", "CSS"],
-      github: "https://github.com/shraddha463/my-portfolio",
-      live: "",
+      github: "https://github.com/shraddha463/shraddha-portfolio",
+      live: "https://shraddha-portfolio-nine-theta.vercel.app/",
     },
   ];
 
