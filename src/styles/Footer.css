@@ -1,0 +1,163 @@
+/* =================================
+   PORTFOLIO FOOTER
+================================= */
+
+.portfolio-footer {
+  background: #08152f;
+  color: #ffffff;
+  padding: 70px 0 0;
+}
+
+/* FOOTER MAIN */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 60px;
+  padding-bottom: 50px;
+}
+
+.footer-brand h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.footer-brand h2 svg {
+  color: #60a5fa;
+  margin-right: 8px;
+}
+
+.footer-brand h2 span {
+  color: #60a5fa;
+}
+
+.footer-brand p {
+  max-width: 350px;
+  color: #aab8d0;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* FOOTER LINKS */
+
+.footer-links h4,
+.footer-social h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.footer-links a {
+  display: block;
+  width: fit-content;
+  color: #aab8d0;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 13px;
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #60a5fa;
+  transform: translateX(5px);
+}
+
+/* SOCIAL ICONS */
+
+.footer-social-icons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.footer-social-icons a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-radius: 9px;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.footer-social-icons a:hover {
+  background: #2563eb;
+  transform: translateY(-5px);
+}
+
+.footer-social p {
+  color: #aab8d0;
+  font-size: 13px;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 22px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-bottom p {
+  color: #aab8d0;
+  font-size: 13px;
+  margin: 0;
+}
+
+.back-to-top {
+  color: #60a5fa;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.back-to-top:hover {
+  color: #ffffff;
+}
+
+.back-to-top svg {
+  margin-left: 6px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .portfolio-footer {
+    padding-top: 50px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}

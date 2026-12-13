@@ -1,0 +1,77 @@
+/* =====================================
+   PROFESSIONAL PORTFOLIO NAVBAR
+===================================== */
+
+.portfolio-navbar {
+  background: #ffffff;
+  padding: 17px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.05);
+}
+
+.portfolio-logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #101c3a !important;
+  letter-spacing: -1px;
+}
+
+.portfolio-logo svg {
+  color: #2563eb;
+  margin-right: 7px;
+}
+
+.portfolio-logo span {
+  color: #2563eb;
+}
+
+.portfolio-navbar .nav-link {
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 9px;
+  transition: 0.3s ease;
+}
+
+.portfolio-navbar .nav-link:hover {
+  color: #2563eb;
+}
+
+.nav-hire-btn {
+  display: inline-block;
+  background: #173b78;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 11px 25px;
+  border-radius: 7px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.nav-hire-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.navbar-toggler {
+  border: none;
+  box-shadow: none !important;
+}
+
+@media (max-width: 991px) {
+  .portfolio-navbar .navbar-nav {
+    padding: 15px 0;
+    align-items: flex-start !important;
+  }
+
+  .portfolio-navbar .nav-link {
+    padding: 10px 0;
+  }
+
+  .nav-hire-btn {
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,157 @@
+/* ABOUT SECTION */
+
+.about-section {
+  padding: 100px 0;
+  background: #ffffff;
+  color: #172033;
+}
+
+.about-heading span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.about-heading h2 {
+  font-size: 38px;
+  font-weight: 800;
+  margin: 12px 0;
+  color: #101c3a;
+}
+
+.about-heading h2 strong {
+  color: #2563eb;
+}
+
+.about-heading p {
+  color: #667085;
+  font-size: 15px;
+}
+
+.about-image-box {
+  padding: 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #e8efff, #f4f7ff);
+}
+
+.about-image-placeholder {
+  min-height: 340px;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #0b1b3b, #173b78);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 25px;
+}
+
+.about-image-placeholder svg {
+  font-size: 65px;
+  color: #60a5fa;
+  margin-bottom: 22px;
+}
+
+.about-image-placeholder h3 {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.about-image-placeholder p {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.about-title {
+  color: #101c3a;
+  font-size: 27px;
+  line-height: 1.5;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.about-title span {
+  color: #2563eb;
+}
+
+.about-description {
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.about-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 17px;
+  margin-bottom: 30px;
+}
+
+.about-info-grid div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f5f8ff;
+  padding: 16px;
+  border-radius: 10px;
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.about-info-grid div:hover {
+  background: #e8efff;
+  transform: translateY(-4px);
+}
+
+.about-info-grid svg {
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.about-contact-btn {
+  display: inline-block;
+  background: #173b78;
+  color: #ffffff;
+  padding: 13px 27px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.about-contact-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 70px 0;
+  }
+
+  .about-heading h2 {
+    font-size: 32px;
+  }
+
+  .about-title {
+    font-size: 23px;
+  }
+
+  .about-image-placeholder {
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
